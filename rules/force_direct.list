@@ -6,6 +6,7 @@ IP-CIDR,218.17.88.0/24,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,100.0.0.0/8,no-resolve
 IP-CIDR,172.89.94.0/24,no-resolve
+IP-CIDR,172.16.0.0/16,no-resolve
 
 
 
