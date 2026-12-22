@@ -52,8 +52,16 @@ DOMAIN,dl.google.com,no-resolve
 
 # AI services
 DOMAIN,platform.deepseek.com,no-resolve
+DOMAIN-SUFFIX,deepseek.com,no-resolve
 DOMAIN-SUFFIX,siliconflow.com,no-resolve
 DOMAIN-SUFFIX,allincode.top,no-resolve
+DOMAIN-SUFFIX,volcengine.com,no-resolve
+DOMAIN-SUFFIX,volces.com,no-resolve
+DOMAIN-SUFFIX,kimi.com,no-resolve
+DOMAIN-SUFFIX,minimaxi.com,no-resolve
+DOMAIN-SUFFIX,stepfun.com,no-resolve
+DOMAIN-SUFFIX,sensetime.com,no-resolve
+DOMAIN-SUFFIX,baichuan-ai.com,no-resolve
 
 
 # government sites
@@ -71,6 +79,142 @@ DOMAIN-SUFFIX,simplexfoundry.com,no-resolve
 DOMAIN-SUFFIX,connectedpdf.com,no-resolve
 DOMAIN-SUFFIX,processon.com,no-resolve
 DOMAIN-SUFFIX,umetrip.com,no-resolve
+
+
+# 国内云与对象存储
+DOMAIN-SUFFIX,tencentcloud.com,no-resolve
+DOMAIN-SUFFIX,baidubce.com,no-resolve
+DOMAIN-SUFFIX,qingcloud.com,no-resolve
+
+# 开发与代码托管
+DOMAIN-SUFFIX,gitee.com,no-resolve
+DOMAIN-SUFFIX,gitee.io,no-resolve
+DOMAIN-SUFFIX,gitcode.com,no-resolve
+DOMAIN-SUFFIX,atomgit.com,no-resolve
+DOMAIN-SUFFIX,coding.net,no-resolve
+DOMAIN-SUFFIX,hf-mirror.com,no-resolve
+DOMAIN-SUFFIX,juejin.im,no-resolve
+DOMAIN-SUFFIX,apifox.com,no-resolve
+DOMAIN-SUFFIX,showdoc.com,no-resolve
+DOMAIN-SUFFIX,showdoc.cc,no-resolve
+
+# 办公协作与设计
+DOMAIN-SUFFIX,yuque.com,no-resolve
+DOMAIN-SUFFIX,wolai.com,no-resolve
+DOMAIN-SUFFIX,larksuite.com,no-resolve
+DOMAIN-SUFFIX,larkoffice.com,no-resolve
+DOMAIN-SUFFIX,wemeet.com,no-resolve
+DOMAIN-SUFFIX,jiandaoyun.com,no-resolve
+DOMAIN-SUFFIX,wps.com,no-resolve
+DOMAIN-SUFFIX,shimo.im,no-resolve
+DOMAIN-SUFFIX,mastergo.com,no-resolve
+DOMAIN-SUFFIX,js.design,no-resolve
+DOMAIN-SUFFIX,modao.cc,no-resolve
+DOMAIN-SUFFIX,mockingbot.com,no-resolve
+DOMAIN-SUFFIX,gaoding.com,no-resolve
+DOMAIN-SUFFIX,chuangkit.com,no-resolve
+DOMAIN-SUFFIX,jianying.com,no-resolve
+
+# 在线教育
+DOMAIN-SUFFIX,icourse163.org,no-resolve
+DOMAIN-SUFFIX,xuetangx.com,no-resolve
+DOMAIN-SUFFIX,zhihuishu.com,no-resolve
+DOMAIN-SUFFIX,chaoxing.net,no-resolve
+DOMAIN-SUFFIX,xuexitong.com,no-resolve
+DOMAIN-SUFFIX,cqvip.com,no-resolve
+DOMAIN-SUFFIX,koolearn.com,no-resolve
+DOMAIN-SUFFIX,100tal.com,no-resolve
+DOMAIN-SUFFIX,zuoyebang.com,no-resolve
+DOMAIN-SUFFIX,yuanfudao.com,no-resolve
+DOMAIN-SUFFIX,hujiang.com,no-resolve
+DOMAIN-SUFFIX,imooc.com,no-resolve
+DOMAIN-SUFFIX,nowcoder.com,no-resolve
+DOMAIN-SUFFIX,shixiseng.com,no-resolve
+
+# 游戏与二次元
+DOMAIN-SUFFIX,mihoyo.com,no-resolve
+DOMAIN-SUFFIX,miyoushe.com,no-resolve
+DOMAIN-SUFFIX,yuanshen.com,no-resolve
+DOMAIN-SUFFIX,bh3.com,no-resolve
+DOMAIN-SUFFIX,hypergryph.com,no-resolve
+DOMAIN-SUFFIX,kurogames.com,no-resolve
+DOMAIN-SUFFIX,wanmei.com,no-resolve
+DOMAIN-SUFFIX,sdo.com,no-resolve
+DOMAIN-SUFFIX,yoozoo.com,no-resolve
+DOMAIN-SUFFIX,37.com,no-resolve
+DOMAIN-SUFFIX,taptap.com,no-resolve
+DOMAIN-SUFFIX,papegames.com,no-resolve
+DOMAIN-SUFFIX,lilithgame.com,no-resolve
+
+# 硬件厂商
+DOMAIN-SUFFIX,lenovo.com,no-resolve
+DOMAIN-SUFFIX,dji.com,no-resolve
+DOMAIN-SUFFIX,dji.net,no-resolve
+DOMAIN-SUFFIX,djicdn.com,no-resolve
+DOMAIN-SUFFIX,skypixel.com,no-resolve
+
+# 财经资讯
+DOMAIN-SUFFIX,jin10.com,no-resolve
+DOMAIN-SUFFIX,hexun.com,no-resolve
+DOMAIN-SUFFIX,wallstreetcn.com,no-resolve
+DOMAIN-SUFFIX,yicai.com,no-resolve
+DOMAIN-SUFFIX,caixin.com,no-resolve
+DOMAIN-SUFFIX,qcc.com,no-resolve
+DOMAIN-SUFFIX,jiemian.com,no-resolve
+DOMAIN-SUFFIX,huxiu.com,no-resolve
+DOMAIN-SUFFIX,leiphone.com,no-resolve
+DOMAIN-SUFFIX,ifanr.com,no-resolve
+DOMAIN-SUFFIX,huanqiu.com,no-resolve
+
+# 电商与社交
+DOMAIN-SUFFIX,rednote.com,no-resolve
+DOMAIN-SUFFIX,doudian.com,no-resolve
+DOMAIN-SUFFIX,youzan.com,no-resolve
+
+# 银行与保险
+DOMAIN-SUFFIX,ccb.com,no-resolve
+DOMAIN-SUFFIX,bankcomm.com,no-resolve
+DOMAIN-SUFFIX,psbc.com,no-resolve
+DOMAIN-SUFFIX,pingan.com,no-resolve
+
+# 物流、出行与本地生活
+DOMAIN-SUFFIX,cainiao.com,no-resolve
+DOMAIN-SUFFIX,yuantong.com,no-resolve
+DOMAIN-SUFFIX,zto.com,no-resolve
+DOMAIN-SUFFIX,yundaex.com,no-resolve
+DOMAIN-SUFFIX,jtexpress.com,no-resolve
+DOMAIN-SUFFIX,ly.com,no-resolve
+DOMAIN-SUFFIX,alitrip.com,no-resolve
+DOMAIN-SUFFIX,fliggy.com,no-resolve
+DOMAIN-SUFFIX,hellobike.com,no-resolve
+DOMAIN-SUFFIX,hello-inc.com,no-resolve
+DOMAIN-SUFFIX,lianjia.com,no-resolve
+DOMAIN-SUFFIX,ke.com,no-resolve
+DOMAIN-SUFFIX,anjuke.com,no-resolve
+DOMAIN-SUFFIX,lagou.com,no-resolve
+DOMAIN-SUFFIX,dxy.com,no-resolve
+
+# 内容与阅读
+DOMAIN-SUFFIX,xmly.com,no-resolve
+DOMAIN-SUFFIX,qingting.fm,no-resolve
+DOMAIN-SUFFIX,changdunovel.com,no-resolve
+DOMAIN-SUFFIX,fanqienovel.com,no-resolve
+DOMAIN-SUFFIX,jjwxc.net,no-resolve
+DOMAIN-SUFFIX,zongheng.com,no-resolve
+DOMAIN-SUFFIX,ciweimao.com,no-resolve
+DOMAIN-SUFFIX,sfacg.com,no-resolve
+DOMAIN-SUFFIX,okjike.com,no-resolve
+DOMAIN-SUFFIX,docin.com,no-resolve
+DOMAIN-SUFFIX,doc88.com,no-resolve
+DOMAIN-SUFFIX,book118.com,no-resolve
+DOMAIN-SUFFIX,renrendoc.com,no-resolve
+DOMAIN-SUFFIX,dongqiudi.com,no-resolve
+DOMAIN-SUFFIX,zhibo8.com,no-resolve
+
+# 网盘与邮箱
+DOMAIN-SUFFIX,123pan.com,no-resolve
+DOMAIN-SUFFIX,123684.com,no-resolve
+DOMAIN-SUFFIX,139.com,no-resolve
 
 
 
