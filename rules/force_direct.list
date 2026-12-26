@@ -52,7 +52,7 @@ DOMAIN,dl.google.com,no-resolve
 
 # AI services
 DOMAIN,platform.deepseek.com,no-resolve
-DOMAIN-SUFFIX,deepseek.com,no-resolve
+DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,siliconflow.com,no-resolve
 DOMAIN-SUFFIX,allincode.top,no-resolve
 DOMAIN-SUFFIX,volcengine.com,no-resolve
