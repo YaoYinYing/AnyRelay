@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,myqcloud.com,no-resolve
 
 # SCI
 DOMAIN-SUFFIX,ablesci.com,no-resolve
+DOMAIN-SUFFIX,biogdp.com,no-resolve
 
 # cn univerities
 DOMAIN-SUFFIX,edu.cn,no-resolve
@@ -79,6 +80,8 @@ DOMAIN-SUFFIX,simplexfoundry.com,no-resolve
 DOMAIN-SUFFIX,connectedpdf.com,no-resolve
 DOMAIN-SUFFIX,processon.com,no-resolve
 DOMAIN-SUFFIX,umetrip.com,no-resolve
+
+
 
 
 # 国内云与对象存储
